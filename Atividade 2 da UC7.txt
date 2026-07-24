@@ -1,0 +1,47 @@
+Atividade 2 da UC7:
+
+I left my laptop on the desk.
+
+We usually deploy new updates on Fridays.
+
+You can find the updated documentation on our website.
+
+The next major release is scheduled on October 15th.
+
+She is discussing the bug with the client on the phone right now.
+
+
+5 frases com 'at':
+
+The daily stand-up meeting starts at 10:00 AM.
+(Horário).
+
+Our lead developer is still at the office.
+(Lugar).
+
+The bug always occurs at index 4 of the array.
+(Programação).
+
+We announced the new open-source project at the tech conference.
+(Evento).
+
+She is incredibly good at debugging legacy code.
+(Livre).
+
+
+5 frases com 'of':
+
+The system is capable of processing thousands of requests per second.
+(Uso do "of" sozinho).
+
+We need to carefully analyze the results of this test before merging the code.
+(Uso do "of this").
+
+She is responsible for the architecture of the new application.
+(Uso do "of the").
+
+A lot of developers prefer using dark mode in their code editors.
+(Uso do "of" sozinho).
+
+The performance of this script is much better than the performance of the old one.
+(Uso de ambos: "of this").
